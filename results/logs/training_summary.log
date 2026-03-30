@@ -1,0 +1,729 @@
+ CIFAR-10 TF — Federated Algorithm Comparison
+ n_clients   = 2
+ num_rounds  = 4
+ batch_size  = 32
+ epochs/rnd  = 4
+ alpha       = 0.1
+ WandB proj  = cifar10-tf-v2
+▶ [1/4] Running FedAvg …
+                                Round 0 started.                                
+[38m2026-03-28 22:31:07,013 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy[0m
+[38m2026-03-28 22:31:07,028 - INFO - Loaded 25935 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy with label distribution:
+[38m2026-03-28 22:31:07,845 - INFO - current_round=0[0m
+wandb: Run data is saved locally in /tmp/nvflare/simulation/cifar10_tf_fedavg_alpha0.1/site-1/wandb/run-20260328_223109-33613206-site-1
+[38m2026-03-28 22:31:15,078 - INFO - Accuracy of the received model on round 0: 10.00%[0m
+[38m2026-03-28 22:31:15,079 - INFO - Train from epoch 0 to 4[0m
+[38m2026-03-28 22:32:09,481 - INFO - Finished Training[0m
+[38m2026-03-28 22:32:10,544 - INFO - Accuracy of the model: 39.59%[0m
+wandb:              accuracy ▁▅▇█
+wandb: global_model_accuracy ▁
+wandb:  local_model_accuracy ▁
+wandb:                  loss █▄▂▁
+wandb:          val_accuracy ▁▄▆█
+wandb:              val_loss ▅▁▃█
+wandb: Run summary:
+wandb:              accuracy 0.66682
+wandb: global_model_accuracy 0.1
+wandb:  local_model_accuracy 0.3959
+wandb:                  loss 0.89285
+wandb:          val_accuracy 0.3959
+wandb:              val_loss 4.33642
+[38m2026-03-28 22:32:18,974 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy[0m
+[38m2026-03-28 22:32:18,994 - INFO - Loaded 24065 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy with label distribution:
+[38m2026-03-28 22:32:19,901 - INFO - current_round=0[0m
+wandb: Run data is saved locally in /tmp/nvflare/simulation/cifar10_tf_fedavg_alpha0.1/site-2/wandb/run-20260328_223220-33613206-site-2
+[38m2026-03-28 22:32:26,657 - INFO - Accuracy of the received model on round 0: 10.00%[0m
+[38m2026-03-28 22:32:26,657 - INFO - Train from epoch 0 to 4[0m
+[38m2026-03-28 22:33:17,100 - INFO - Finished Training[0m
+[38m2026-03-28 22:33:18,195 - INFO - Accuracy of the model: 43.96%[0m
+wandb:              accuracy ▁▆▇█
+wandb: global_model_accuracy ▁
+wandb:  local_model_accuracy ▁
+wandb:                  loss █▄▂▁
+wandb:          val_accuracy ▁▆▇█
+wandb:              val_loss █▆▁▃
+wandb: Run summary:
+wandb:              accuracy 0.83998
+wandb: global_model_accuracy 0.1
+wandb:  local_model_accuracy 0.4396
+wandb:                  loss 0.45698
+wandb:          val_accuracy 0.4396
+wandb:              val_loss 3.15891
+                                Round 1 started.                                
+[38m2026-03-28 22:33:26,262 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy[0m
+[38m2026-03-28 22:33:26,283 - INFO - Loaded 25935 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy with label distribution:
+[38m2026-03-28 22:33:27,281 - INFO - current_round=1[0m
+wandb: Run data is saved locally in /tmp/nvflare/simulation/cifar10_tf_fedavg_alpha0.1/site-1/wandb/run-20260328_223327-33613206-site-1
+[38m2026-03-28 22:33:33,644 - INFO - Accuracy of the received model on round 1: 10.07%[0m
+[38m2026-03-28 22:33:33,644 - INFO - Train from epoch 4 to 8[0m
+[38m2026-03-28 22:34:27,873 - INFO - Finished Training[0m
+[38m2026-03-28 22:34:28,937 - INFO - Accuracy of the model: 45.01%[0m
+wandb:             accuracy ▁▆█
+wandb: local_model_accuracy ▁
+wandb:                 loss █▄▁
+wandb:         val_accuracy ▁▄█
+wandb:             val_loss ▆▁█
+wandb: Run summary:
+wandb:              accuracy 0.75851
+wandb: global_model_accuracy 0.1
+wandb:  local_model_accuracy 0.4501
+wandb:                  loss 0.66212
+wandb:          val_accuracy 0.4501
+wandb:              val_loss 3.91698
+[38m2026-03-28 22:34:37,800 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy[0m
+[38m2026-03-28 22:34:37,823 - INFO - Loaded 24065 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy with label distribution:
+[38m2026-03-28 22:34:38,814 - INFO - current_round=1[0m
+wandb: Run data is saved locally in /tmp/nvflare/simulation/cifar10_tf_fedavg_alpha0.1/site-2/wandb/run-20260328_223439-33613206-site-2
+[38m2026-03-28 22:34:45,277 - INFO - Accuracy of the received model on round 1: 10.07%[0m
+[38m2026-03-28 22:34:45,277 - INFO - Train from epoch 4 to 8[0m
+[38m2026-03-28 22:35:35,781 - INFO - Finished Training[0m
+[38m2026-03-28 22:35:36,850 - INFO - Accuracy of the model: 49.17%[0m
+wandb:             accuracy ▁▅█
+wandb: local_model_accuracy ▁
+wandb:                 loss █▃▁
+wandb:         val_accuracy ▁▇█
+wandb:             val_loss ▅▁█
+wandb: Run summary:
+wandb:              accuracy 0.891
+wandb: global_model_accuracy 0.1
+wandb:  local_model_accuracy 0.4917
+wandb:                  loss 0.31952
+wandb:          val_accuracy 0.4917
+wandb:              val_loss 3.18377
+                                Round 2 started.                                
+[38m2026-03-28 22:35:45,141 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy[0m
+[38m2026-03-28 22:35:45,159 - INFO - Loaded 25935 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy with label distribution:
+[38m2026-03-28 22:35:46,059 - INFO - current_round=2[0m
+wandb: Run data is saved locally in /tmp/nvflare/simulation/cifar10_tf_fedavg_alpha0.1/site-1/wandb/run-20260328_223546-33613206-site-1
+[38m2026-03-28 22:35:52,521 - INFO - Accuracy of the received model on round 2: 31.90%[0m
+[38m2026-03-28 22:35:52,522 - INFO - Train from epoch 8 to 12[0m
+[38m2026-03-28 22:36:49,517 - INFO - Finished Training[0m
+[38m2026-03-28 22:36:50,588 - INFO - Accuracy of the model: 43.81%[0m
+wandb:             accuracy ▁▆█
+wandb: local_model_accuracy ▁
+wandb:                 loss █▄▁
+wandb:         val_accuracy ▄█▁
+wandb:             val_loss ▁▆█
+wandb: Run summary:
+wandb:              accuracy 0.79869
+wandb: global_model_accuracy 0.1
+wandb:  local_model_accuracy 0.4381
+wandb:                  loss 0.55393
+wandb:          val_accuracy 0.4381
+wandb:              val_loss 3.87295
+[38m2026-03-28 22:36:59,878 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy[0m
+[38m2026-03-28 22:36:59,895 - INFO - Loaded 24065 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy with label distribution:
+[38m2026-03-28 22:37:00,853 - INFO - current_round=2[0m
+wandb: Run data is saved locally in /tmp/nvflare/simulation/cifar10_tf_fedavg_alpha0.1/site-2/wandb/run-20260328_223701-33613206-site-2
+[38m2026-03-28 22:37:07,341 - INFO - Accuracy of the received model on round 2: 31.90%[0m
+[38m2026-03-28 22:37:07,342 - INFO - Train from epoch 8 to 12[0m
+[38m2026-03-28 22:37:58,900 - INFO - Finished Training[0m
+[38m2026-03-28 22:38:00,041 - INFO - Accuracy of the model: 53.23%[0m
+wandb:             accuracy ▁▅█
+wandb: local_model_accuracy ▁
+wandb:                 loss █▄▁
+wandb:         val_accuracy ▁▅█
+wandb:             val_loss ▇█▁
+wandb: Run summary:
+wandb:              accuracy 0.91926
+wandb: global_model_accuracy 0.1
+wandb:  local_model_accuracy 0.5323
+wandb:                  loss 0.242
+wandb:          val_accuracy 0.5323
+wandb:              val_loss 2.49276
+                                Round 3 started.                                
+[38m2026-03-28 22:38:08,025 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy[0m
+[38m2026-03-28 22:38:08,047 - INFO - Loaded 25935 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy with label distribution:
+[38m2026-03-28 22:38:08,962 - INFO - current_round=3[0m
+wandb: Run data is saved locally in /tmp/nvflare/simulation/cifar10_tf_fedavg_alpha0.1/site-1/wandb/run-20260328_223809-33613206-site-1
+[38m2026-03-28 22:38:15,745 - INFO - Accuracy of the received model on round 3: 56.56%[0m
+[38m2026-03-28 22:38:15,745 - INFO - Train from epoch 12 to 16[0m
+[38m2026-03-28 22:39:11,900 - INFO - Finished Training[0m
+[38m2026-03-28 22:39:12,949 - INFO - Accuracy of the model: 48.13%[0m
+wandb:             accuracy ▁▅█
+wandb: local_model_accuracy ▁
+wandb:                 loss █▄▁
+wandb:         val_accuracy ▂▁█
+wandb:             val_loss ▅█▁
+wandb: Run summary:
+wandb:              accuracy 0.82699
+wandb: global_model_accuracy 0.1
+wandb:  local_model_accuracy 0.4813
+wandb:                  loss 0.48074
+wandb:          val_accuracy 0.4813
+wandb:              val_loss 3.36878
+[38m2026-03-28 22:39:21,356 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy[0m
+[38m2026-03-28 22:39:21,386 - INFO - Loaded 24065 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy with label distribution:
+[38m2026-03-28 22:39:22,307 - INFO - current_round=3[0m
+wandb: Run data is saved locally in /tmp/nvflare/simulation/cifar10_tf_fedavg_alpha0.1/site-2/wandb/run-20260328_223922-33613206-site-2
+[38m2026-03-28 22:39:28,693 - INFO - Accuracy of the received model on round 3: 56.56%[0m
+[38m2026-03-28 22:39:28,693 - INFO - Train from epoch 12 to 16[0m
+[38m2026-03-28 22:40:20,473 - INFO - Finished Training[0m
+[38m2026-03-28 22:40:21,527 - INFO - Accuracy of the model: 53.39%[0m
+wandb:             accuracy ▁▆█
+wandb: local_model_accuracy ▁
+wandb:                 loss █▄▁
+wandb:         val_accuracy █▁▅
+wandb:             val_loss ▁█▆
+wandb: Run summary:
+wandb:              accuracy 0.93069
+wandb: global_model_accuracy 0.1
+wandb:  local_model_accuracy 0.5339
+wandb:                  loss 0.20191
+wandb:          val_accuracy 0.5339
+wandb:              val_loss 2.58511
+                                Finished FedAvg.                                
+[38m2026-03-28 22:40:30,827 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy[0m
+[38m2026-03-28 22:40:30,859 - INFO - Loaded 25935 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy with label distribution:
+Running FedAvg (4 rounds) with alpha = 0.1 and 2 clients
+Preparing CIFAR10 and doing data split with alpha = 0.1
+Partition CIFAR-10 dataset into 2 sites with Dirichlet sampling under alpha 0.1
+Save split index 1 of 2 to /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy
+Save split index 2 of 2 to /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy
+Split data saved to: /tmp/cifar10_splits/clients2_alpha0.1
+['/tmp/cifar10_splits/clients2_alpha0.1/site-1.npy', '/tmp/cifar10_splits/clients2_alpha0.1/site-2.npy']
+Note, get_status returns None in SimEnv. The simulation logs can be found at /tmp/nvflare/simulation/cifar10_tf_fedavg_alpha0.1
+Note, get_status returns None in SimEnv. The simulation logs can be found at /tmp/nvflare/simulation/cifar10_tf_fedavg_alpha0.1
+Result can be found in: /tmp/nvflare/simulation/cifar10_tf_fedavg_alpha0.1
+▶ [2/4] Running FedProx …
+                                Round 0 started.                                
+[38m2026-03-28 22:40:48,879 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy[0m
+[38m2026-03-28 22:40:48,932 - INFO - Loaded 25935 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy with label distribution:
+[38m2026-03-28 22:40:49,839 - INFO - current_round=0[0m
+wandb: Run data is saved locally in /tmp/nvflare/simulation/cifar10_tf_fedprox_alpha0.1/site-1/wandb/run-20260328_224050-3140cc9b-site-1
+[38m2026-03-28 22:40:57,145 - INFO - Accuracy of the received model on round 0: 7.72%[0m
+[38m2026-03-28 22:40:57,145 - INFO - Train from epoch 0 to 4[0m
+[38m2026-03-28 22:41:52,396 - INFO - Finished Training[0m
+[38m2026-03-28 22:41:53,530 - INFO - Accuracy of the model: 38.89%[0m
+wandb:              accuracy ▁▅▇█
+wandb: global_model_accuracy ▁
+wandb:  local_model_accuracy ▁
+wandb:                  loss █▄▂▁
+wandb:          val_accuracy ▁▄▇█
+wandb:              val_loss █▁▆▃
+wandb: Run summary:
+wandb:              accuracy 0.66343
+wandb: global_model_accuracy 0.0772
+wandb:  local_model_accuracy 0.3889
+wandb:                  loss 0.89067
+wandb:          val_accuracy 0.3889
+wandb:              val_loss 4.00894
+[38m2026-03-28 22:42:01,789 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy[0m
+[38m2026-03-28 22:42:01,853 - INFO - Loaded 24065 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy with label distribution:
+[38m2026-03-28 22:42:02,747 - INFO - current_round=0[0m
+wandb: Run data is saved locally in /tmp/nvflare/simulation/cifar10_tf_fedprox_alpha0.1/site-2/wandb/run-20260328_224203-3140cc9b-site-2
+[38m2026-03-28 22:42:09,855 - INFO - Accuracy of the received model on round 0: 7.72%[0m
+[38m2026-03-28 22:42:09,856 - INFO - Train from epoch 0 to 4[0m
+[38m2026-03-28 22:43:01,768 - INFO - Finished Training[0m
+[38m2026-03-28 22:43:02,836 - INFO - Accuracy of the model: 42.10%[0m
+wandb:              accuracy ▁▆▇█
+wandb: global_model_accuracy ▁
+wandb:  local_model_accuracy ▁
+wandb:                  loss █▄▂▁
+wandb:          val_accuracy ▁███
+wandb:              val_loss █▁▄▄
+wandb: Run summary:
+wandb:              accuracy 0.83894
+wandb: global_model_accuracy 0.0772
+wandb:  local_model_accuracy 0.421
+wandb:                  loss 0.4683
+wandb:          val_accuracy 0.421
+wandb:              val_loss 3.29635
+                                Round 1 started.                                
+[38m2026-03-28 22:43:11,255 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy[0m
+[38m2026-03-28 22:43:11,274 - INFO - Loaded 25935 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy with label distribution:
+[38m2026-03-28 22:43:12,217 - INFO - current_round=1[0m
+wandb: Run data is saved locally in /tmp/nvflare/simulation/cifar10_tf_fedprox_alpha0.1/site-1/wandb/run-20260328_224312-3140cc9b-site-1
+[38m2026-03-28 22:43:18,822 - INFO - Accuracy of the received model on round 1: 10.04%[0m
+[38m2026-03-28 22:43:18,823 - INFO - Train from epoch 4 to 8[0m
+[38m2026-03-28 22:44:16,118 - INFO - Finished Training[0m
+[38m2026-03-28 22:44:17,259 - INFO - Accuracy of the model: 45.42%[0m
+wandb:             accuracy ▁▅█
+wandb: local_model_accuracy ▁
+wandb:                 loss █▄▁
+wandb:         val_accuracy ▁▇█
+wandb:             val_loss ▃▁█
+wandb: Run summary:
+wandb:              accuracy 0.76144
+wandb: global_model_accuracy 0.0772
+wandb:  local_model_accuracy 0.4542
+wandb:                  loss 0.65664
+wandb:          val_accuracy 0.4542
+wandb:              val_loss 3.94674
+[38m2026-03-28 22:44:26,093 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy[0m
+[38m2026-03-28 22:44:26,109 - INFO - Loaded 24065 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy with label distribution:
+[38m2026-03-28 22:44:27,003 - INFO - current_round=1[0m
+wandb: Run data is saved locally in /tmp/nvflare/simulation/cifar10_tf_fedprox_alpha0.1/site-2/wandb/run-20260328_224427-3140cc9b-site-2
+[38m2026-03-28 22:44:33,950 - INFO - Accuracy of the received model on round 1: 10.04%[0m
+[38m2026-03-28 22:44:33,950 - INFO - Train from epoch 4 to 8[0m
+[38m2026-03-28 22:45:25,744 - INFO - Finished Training[0m
+[38m2026-03-28 22:45:26,808 - INFO - Accuracy of the model: 48.96%[0m
+wandb:             accuracy ▁▅█
+wandb: local_model_accuracy ▁
+wandb:                 loss █▄▁
+wandb:         val_accuracy ▁▆█
+wandb:             val_loss ▁█▃
+wandb: Run summary:
+wandb:              accuracy 0.89296
+wandb: global_model_accuracy 0.0772
+wandb:  local_model_accuracy 0.4896
+wandb:                  loss 0.31115
+wandb:          val_accuracy 0.4896
+wandb:              val_loss 2.95592
+                                Round 2 started.                                
+[38m2026-03-28 22:45:35,720 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy[0m
+[38m2026-03-28 22:45:35,737 - INFO - Loaded 25935 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy with label distribution:
+[38m2026-03-28 22:45:36,624 - INFO - current_round=2[0m
+wandb: Run data is saved locally in /tmp/nvflare/simulation/cifar10_tf_fedprox_alpha0.1/site-1/wandb/run-20260328_224537-3140cc9b-site-1
+[38m2026-03-28 22:45:43,278 - INFO - Accuracy of the received model on round 2: 35.56%[0m
+[38m2026-03-28 22:45:43,279 - INFO - Train from epoch 8 to 12[0m
+[38m2026-03-28 22:46:39,468 - INFO - Finished Training[0m
+[38m2026-03-28 22:46:40,562 - INFO - Accuracy of the model: 47.04%[0m
+wandb:             accuracy ▁▄█
+wandb: local_model_accuracy ▁
+wandb:                 loss █▅▁
+wandb:         val_accuracy ▁█▅
+wandb:             val_loss █▁▁
+wandb: Run summary:
+wandb:              accuracy 0.80289
+wandb: global_model_accuracy 0.0772
+wandb:  local_model_accuracy 0.4704
+wandb:                  loss 0.54074
+wandb:          val_accuracy 0.4704
+wandb:              val_loss 3.44318
+[38m2026-03-28 22:46:49,780 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy[0m
+[38m2026-03-28 22:46:49,799 - INFO - Loaded 24065 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy with label distribution:
+[38m2026-03-28 22:46:50,768 - INFO - current_round=2[0m
+wandb: Run data is saved locally in /tmp/nvflare/simulation/cifar10_tf_fedprox_alpha0.1/site-2/wandb/run-20260328_224651-3140cc9b-site-2
+[38m2026-03-28 22:46:57,329 - INFO - Accuracy of the received model on round 2: 35.57%[0m
+[38m2026-03-28 22:46:57,330 - INFO - Train from epoch 8 to 12[0m
+[38m2026-03-28 22:47:48,891 - INFO - Finished Training[0m
+[38m2026-03-28 22:47:49,960 - INFO - Accuracy of the model: 51.05%[0m
+wandb:             accuracy ▁▆█
+wandb: local_model_accuracy ▁
+wandb:                 loss █▄▁
+wandb:         val_accuracy █▁▆
+wandb:             val_loss ▁██
+wandb: Run summary:
+wandb:              accuracy 0.91427
+wandb: global_model_accuracy 0.0772
+wandb:  local_model_accuracy 0.5105
+wandb:                  loss 0.2532
+wandb:          val_accuracy 0.5105
+wandb:              val_loss 2.9519
+                                Round 3 started.                                
+[38m2026-03-28 22:47:58,198 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy[0m
+[38m2026-03-28 22:47:58,214 - INFO - Loaded 25935 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy with label distribution:
+[38m2026-03-28 22:47:59,122 - INFO - current_round=3[0m
+wandb: Run data is saved locally in /tmp/nvflare/simulation/cifar10_tf_fedprox_alpha0.1/site-1/wandb/run-20260328_224759-3140cc9b-site-1
+[38m2026-03-28 22:48:05,952 - INFO - Accuracy of the received model on round 3: 61.25%[0m
+[38m2026-03-28 22:48:05,953 - INFO - Train from epoch 12 to 16[0m
+[38m2026-03-28 22:49:02,595 - INFO - Finished Training[0m
+[38m2026-03-28 22:49:03,681 - INFO - Accuracy of the model: 46.35%[0m
+wandb:             accuracy ▁▄█
+wandb: local_model_accuracy ▁
+wandb:                 loss █▅▁
+wandb:         val_accuracy █▅▁
+wandb:             val_loss ▁▇█
+wandb: Run summary:
+wandb:              accuracy 0.82842
+wandb: global_model_accuracy 0.0772
+wandb:  local_model_accuracy 0.4635
+wandb:                  loss 0.47453
+wandb:          val_accuracy 0.4635
+wandb:              val_loss 3.81553
+[38m2026-03-28 22:49:11,970 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy[0m
+[38m2026-03-28 22:49:11,991 - INFO - Loaded 24065 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy with label distribution:
+[38m2026-03-28 22:49:12,916 - INFO - current_round=3[0m
+wandb: Run data is saved locally in /tmp/nvflare/simulation/cifar10_tf_fedprox_alpha0.1/site-2/wandb/run-20260328_224913-3140cc9b-site-2
+[38m2026-03-28 22:49:19,338 - INFO - Accuracy of the received model on round 3: 61.25%[0m
+[38m2026-03-28 22:49:19,339 - INFO - Train from epoch 12 to 16[0m
+[38m2026-03-28 22:50:10,689 - INFO - Finished Training[0m
+[38m2026-03-28 22:50:11,758 - INFO - Accuracy of the model: 56.06%[0m
+wandb:             accuracy ▁▅█
+wandb: local_model_accuracy ▁
+wandb:                 loss █▃▁
+wandb:         val_accuracy ▁▅█
+wandb:             val_loss ▇▁█
+wandb: Run summary:
+wandb:              accuracy 0.92973
+wandb: global_model_accuracy 0.0772
+wandb:  local_model_accuracy 0.5606
+wandb:                  loss 0.20388
+wandb:          val_accuracy 0.5606
+wandb:              val_loss 2.52876
+                                Finished FedAvg.                                
+[38m2026-03-28 22:50:19,627 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy[0m
+[38m2026-03-28 22:50:19,645 - INFO - Loaded 25935 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy with label distribution:
+Running FedProx (4 rounds) with alpha = 0.1 and 2 clients and fedprox_mu = 1e-05
+Preparing CIFAR10 and doing data split with alpha = 0.1
+Partition CIFAR-10 dataset into 2 sites with Dirichlet sampling under alpha 0.1
+Save split index 1 of 2 to /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy
+Save split index 2 of 2 to /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy
+Split data saved to: /tmp/cifar10_splits/clients2_alpha0.1
+['/tmp/cifar10_splits/clients2_alpha0.1/site-1.npy', '/tmp/cifar10_splits/clients2_alpha0.1/site-2.npy']
+Note, get_status returns None in SimEnv. The simulation logs can be found at /tmp/nvflare/simulation/cifar10_tf_fedprox_alpha0.1
+Note, get_status returns None in SimEnv. The simulation logs can be found at /tmp/nvflare/simulation/cifar10_tf_fedprox_alpha0.1
+Result can be found in: /tmp/nvflare/simulation/cifar10_tf_fedprox_alpha0.1
+▶ [3/4] Running FedOpt …
+                                Round 0 started.                                
+[38m2026-03-28 22:50:36,887 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy[0m
+[38m2026-03-28 22:50:36,905 - INFO - Loaded 25935 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy with label distribution:
+[38m2026-03-28 22:50:37,793 - INFO - current_round=0[0m
+wandb: Run data is saved locally in /tmp/nvflare/simulation/cifar10_tf_fedopt_alpha0.1/site-1/wandb/run-20260328_225038-e6abf093-site-1
+[38m2026-03-28 22:50:44,702 - INFO - Accuracy of the received model on round 0: 11.84%[0m
+[38m2026-03-28 22:50:44,703 - INFO - Train from epoch 0 to 4[0m
+[38m2026-03-28 22:51:40,655 - INFO - Finished Training[0m
+[38m2026-03-28 22:51:41,735 - INFO - Accuracy of the model: 38.52%[0m
+wandb:              accuracy ▁▅▇█
+wandb: global_model_accuracy ▁
+wandb:  local_model_accuracy ▁
+wandb:                  loss █▄▂▁
+wandb:          val_accuracy ▁▄▅█
+wandb:              val_loss ▁▇██
+wandb: Run summary:
+wandb:              accuracy 0.6696
+wandb: global_model_accuracy 0.1184
+wandb:  local_model_accuracy 0.3852
+wandb:                  loss 0.87941
+wandb:          val_accuracy 0.3852
+wandb:              val_loss 3.9615
+[38m2026-03-28 22:51:49,782 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy[0m
+[38m2026-03-28 22:51:49,801 - INFO - Loaded 24065 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy with label distribution:
+[38m2026-03-28 22:51:50,780 - INFO - current_round=0[0m
+wandb: Run data is saved locally in /tmp/nvflare/simulation/cifar10_tf_fedopt_alpha0.1/site-2/wandb/run-20260328_225151-e6abf093-site-2
+[38m2026-03-28 22:51:57,460 - INFO - Accuracy of the received model on round 0: 11.84%[0m
+[38m2026-03-28 22:51:57,461 - INFO - Train from epoch 0 to 4[0m
+[38m2026-03-28 22:52:48,990 - INFO - Finished Training[0m
+[38m2026-03-28 22:52:50,106 - INFO - Accuracy of the model: 44.61%[0m
+wandb:              accuracy ▁▆▇█
+wandb: global_model_accuracy ▁
+wandb:  local_model_accuracy ▁
+wandb:                  loss █▄▂▁
+wandb:          val_accuracy ▁▅▇█
+wandb:              val_loss █▇▁▂
+wandb: Run summary:
+wandb:              accuracy 0.84596
+wandb: global_model_accuracy 0.1184
+wandb:  local_model_accuracy 0.4461
+wandb:                  loss 0.44721
+wandb:          val_accuracy 0.4461
+wandb:              val_loss 3.08834
+                                Round 1 started.                                
+[38m2026-03-28 22:52:58,822 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy[0m
+[38m2026-03-28 22:52:58,839 - INFO - Loaded 25935 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy with label distribution:
+[38m2026-03-28 22:52:59,755 - INFO - current_round=1[0m
+wandb: Run data is saved locally in /tmp/nvflare/simulation/cifar10_tf_fedopt_alpha0.1/site-1/wandb/run-20260328_225300-e6abf093-site-1
+[38m2026-03-28 22:53:06,568 - INFO - Accuracy of the received model on round 1: 10.00%[0m
+[38m2026-03-28 22:53:06,568 - INFO - Train from epoch 4 to 8[0m
+[38m2026-03-28 22:54:03,211 - INFO - Finished Training[0m
+[38m2026-03-28 22:54:04,314 - INFO - Accuracy of the model: 41.22%[0m
+wandb:             accuracy ▁▅█
+wandb: local_model_accuracy ▁
+wandb:                 loss █▄▁
+wandb:         val_accuracy ▂█▁
+wandb:             val_loss █▁▂
+wandb: Run summary:
+wandb:              accuracy 0.76464
+wandb: global_model_accuracy 0.1184
+wandb:  local_model_accuracy 0.4122
+wandb:                  loss 0.65468
+wandb:          val_accuracy 0.4122
+wandb:              val_loss 3.99471
+[38m2026-03-28 22:54:12,556 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy[0m
+[38m2026-03-28 22:54:12,571 - INFO - Loaded 24065 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy with label distribution:
+[38m2026-03-28 22:54:13,495 - INFO - current_round=1[0m
+wandb: Run data is saved locally in /tmp/nvflare/simulation/cifar10_tf_fedopt_alpha0.1/site-2/wandb/run-20260328_225414-e6abf093-site-2
+[38m2026-03-28 22:54:19,832 - INFO - Accuracy of the received model on round 1: 10.00%[0m
+[38m2026-03-28 22:54:19,833 - INFO - Train from epoch 4 to 8[0m
+[38m2026-03-28 22:55:11,224 - INFO - Finished Training[0m
+[38m2026-03-28 22:55:12,332 - INFO - Accuracy of the model: 48.37%[0m
+wandb:             accuracy ▁▅█
+wandb: local_model_accuracy ▁
+wandb:                 loss █▄▁
+wandb:         val_accuracy ▄▁█
+wandb:             val_loss ▁▇█
+wandb: Run summary:
+wandb:              accuracy 0.89183
+wandb: global_model_accuracy 0.1184
+wandb:  local_model_accuracy 0.4837
+wandb:                  loss 0.31399
+wandb:          val_accuracy 0.4837
+wandb:              val_loss 3.05659
+                                Round 2 started.                                
+[38m2026-03-28 22:55:22,647 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy[0m
+[38m2026-03-28 22:55:22,692 - INFO - Loaded 25935 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy with label distribution:
+[38m2026-03-28 22:55:23,658 - INFO - current_round=2[0m
+wandb: Run data is saved locally in /tmp/nvflare/simulation/cifar10_tf_fedopt_alpha0.1/site-1/wandb/run-20260328_225524-e6abf093-site-1
+[38m2026-03-28 22:55:30,676 - INFO - Accuracy of the received model on round 2: 40.57%[0m
+[38m2026-03-28 22:55:30,677 - INFO - Train from epoch 8 to 12[0m
+[38m2026-03-28 22:56:27,091 - INFO - Finished Training[0m
+[38m2026-03-28 22:56:28,166 - INFO - Accuracy of the model: 48.10%[0m
+wandb:             accuracy ▁▃█
+wandb: local_model_accuracy ▁
+wandb:                 loss █▅▁
+wandb:         val_accuracy ▆▁█
+wandb:             val_loss ▁▃█
+wandb: Run summary:
+wandb:              accuracy 0.80494
+wandb: global_model_accuracy 0.1184
+wandb:  local_model_accuracy 0.481
+wandb:                  loss 0.54762
+wandb:          val_accuracy 0.481
+wandb:              val_loss 4.3147
+[38m2026-03-28 22:56:37,292 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy[0m
+[38m2026-03-28 22:56:37,326 - INFO - Loaded 24065 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy with label distribution:
+[38m2026-03-28 22:56:38,288 - INFO - current_round=2[0m
+wandb: Run data is saved locally in /tmp/nvflare/simulation/cifar10_tf_fedopt_alpha0.1/site-2/wandb/run-20260328_225638-e6abf093-site-2
+[38m2026-03-28 22:56:45,177 - INFO - Accuracy of the received model on round 2: 40.57%[0m
+[38m2026-03-28 22:56:45,177 - INFO - Train from epoch 8 to 12[0m
+[38m2026-03-28 22:57:36,457 - INFO - Finished Training[0m
+[38m2026-03-28 22:57:37,574 - INFO - Accuracy of the model: 49.69%[0m
+wandb:             accuracy ▁██
+wandb: local_model_accuracy ▁
+wandb:                 loss █▁▂
+wandb:         val_accuracy ▁█▂
+wandb:             val_loss ▁█▇
+wandb: Run summary:
+wandb:              accuracy 0.90933
+wandb: global_model_accuracy 0.1184
+wandb:  local_model_accuracy 0.4969
+wandb:                  loss 0.26774
+wandb:          val_accuracy 0.4969
+wandb:              val_loss 2.95433
+                                Round 3 started.                                
+[38m2026-03-28 22:57:46,245 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy[0m
+[38m2026-03-28 22:57:46,263 - INFO - Loaded 25935 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy with label distribution:
+[38m2026-03-28 22:57:47,187 - INFO - current_round=3[0m
+wandb: Run data is saved locally in /tmp/nvflare/simulation/cifar10_tf_fedopt_alpha0.1/site-1/wandb/run-20260328_225748-e6abf093-site-1
+[38m2026-03-28 22:57:54,013 - INFO - Accuracy of the received model on round 3: 65.95%[0m
+[38m2026-03-28 22:57:54,014 - INFO - Train from epoch 12 to 16[0m
+[38m2026-03-28 22:58:50,199 - INFO - Finished Training[0m
+[38m2026-03-28 22:58:51,287 - INFO - Accuracy of the model: 48.01%[0m
+wandb:             accuracy ▁▆█
+wandb: local_model_accuracy ▁
+wandb:                 loss █▄▁
+wandb:         val_accuracy ▁█▅
+wandb:             val_loss ▇▁█
+wandb: Run summary:
+wandb:              accuracy 0.82861
+wandb: global_model_accuracy 0.1184
+wandb:  local_model_accuracy 0.4801
+wandb:                  loss 0.4761
+wandb:          val_accuracy 0.4801
+wandb:              val_loss 4.00652
+[38m2026-03-28 22:58:59,552 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy[0m
+[38m2026-03-28 22:58:59,569 - INFO - Loaded 24065 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy with label distribution:
+[38m2026-03-28 22:59:00,496 - INFO - current_round=3[0m
+wandb: Run data is saved locally in /tmp/nvflare/simulation/cifar10_tf_fedopt_alpha0.1/site-2/wandb/run-20260328_225901-e6abf093-site-2
+[38m2026-03-28 22:59:07,601 - INFO - Accuracy of the received model on round 3: 65.95%[0m
+[38m2026-03-28 22:59:07,602 - INFO - Train from epoch 12 to 16[0m
+[38m2026-03-28 22:59:58,995 - INFO - Finished Training[0m
+[38m2026-03-28 23:00:00,074 - INFO - Accuracy of the model: 52.61%[0m
+wandb:             accuracy ▁▅█
+wandb: local_model_accuracy ▁
+wandb:                 loss █▃▁
+wandb:         val_accuracy █▁▃
+wandb:             val_loss ▅▁█
+wandb: Run summary:
+wandb:              accuracy 0.93214
+wandb: global_model_accuracy 0.1184
+wandb:  local_model_accuracy 0.5261
+wandb:                  loss 0.20227
+wandb:          val_accuracy 0.5261
+wandb:              val_loss 2.83817
+                                Finished FedAvg.                                
+[38m2026-03-28 23:00:08,690 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy[0m
+[38m2026-03-28 23:00:08,763 - INFO - Loaded 25935 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy with label distribution:
+Running FedOpt (4 rounds) with alpha = 0.1 and 2 clients
+Preparing CIFAR10 and doing data split with alpha = 0.1
+Partition CIFAR-10 dataset into 2 sites with Dirichlet sampling under alpha 0.1
+Save split index 1 of 2 to /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy
+Save split index 2 of 2 to /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy
+Split data saved to: /tmp/cifar10_splits/clients2_alpha0.1
+['/tmp/cifar10_splits/clients2_alpha0.1/site-1.npy', '/tmp/cifar10_splits/clients2_alpha0.1/site-2.npy']
+Note, get_status returns None in SimEnv. The simulation logs can be found at /tmp/nvflare/simulation/cifar10_tf_fedopt_alpha0.1
+Note, get_status returns None in SimEnv. The simulation logs can be found at /tmp/nvflare/simulation/cifar10_tf_fedopt_alpha0.1
+Result can be found in: /tmp/nvflare/simulation/cifar10_tf_fedopt_alpha0.1
+▶ [4/4] Running SCAFFOLD …
+[38m2026-03-28 23:00:20,912 - INFO - Round 0 started.[0m
+[38m2026-03-28 23:00:26,865 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy[0m
+[38m2026-03-28 23:00:26,881 - INFO - Loaded 25935 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy with label distribution:
+[38m2026-03-28 23:00:27,952 - INFO - current_round=0[0m
+wandb: Run data is saved locally in /tmp/nvflare/simulation/cifar10_tf_scaffold_alpha0.1/site-1/wandb/run-20260328_230028-d63e7b2f-site-1
+[38m2026-03-28 23:00:35,401 - INFO - Accuracy of the received model on round 0: 9.47%[0m
+[38m2026-03-28 23:00:35,401 - INFO - Train from epoch 0 to 4[0m
+[38m2026-03-28 23:01:33,913 - INFO - Finished Training[0m
+[38m2026-03-28 23:01:35,080 - INFO - Accuracy of the model: 39.79%[0m
+wandb:              accuracy ▁▅▇█
+wandb: global_model_accuracy ▁
+wandb:  local_model_accuracy ▁
+wandb:                  loss █▄▂▁
+wandb:          val_accuracy ▁▄▅█
+wandb:              val_loss ▇█▁▄
+wandb: Run summary:
+wandb:              accuracy 0.66798
+wandb: global_model_accuracy 0.0947
+wandb:  local_model_accuracy 0.3979
+wandb:                  loss 0.87874
+wandb:          val_accuracy 0.3979
+wandb:              val_loss 4.08921
+[38m2026-03-28 23:01:43,413 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy[0m
+[38m2026-03-28 23:01:43,451 - INFO - Loaded 24065 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy with label distribution:
+[38m2026-03-28 23:01:44,513 - INFO - current_round=0[0m
+wandb: Run data is saved locally in /tmp/nvflare/simulation/cifar10_tf_scaffold_alpha0.1/site-2/wandb/run-20260328_230145-d63e7b2f-site-2
+[38m2026-03-28 23:01:51,506 - INFO - Accuracy of the received model on round 0: 9.47%[0m
+[38m2026-03-28 23:01:51,507 - INFO - Train from epoch 0 to 4[0m
+[38m2026-03-28 23:02:45,299 - INFO - Finished Training[0m
+[38m2026-03-28 23:02:46,427 - INFO - Accuracy of the model: 42.94%[0m
+wandb:              accuracy ▁▆▇█
+wandb: global_model_accuracy ▁
+wandb:  local_model_accuracy ▁
+wandb:                  loss █▄▂▁
+wandb:          val_accuracy ▁▆██
+wandb:              val_loss █▁▂▅
+wandb: Run summary:
+wandb:              accuracy 0.84567
+wandb: global_model_accuracy 0.0947
+wandb:  local_model_accuracy 0.4294
+wandb:                  loss 0.44762
+wandb:          val_accuracy 0.4294
+wandb:              val_loss 3.46945
+[38m2026-03-28 23:02:51,074 - INFO - Round 1 started.[0m
+[38m2026-03-28 23:02:56,925 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy[0m
+[38m2026-03-28 23:02:56,942 - INFO - Loaded 25935 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy with label distribution:
+[38m2026-03-28 23:02:57,996 - INFO - current_round=1[0m
+wandb: Run data is saved locally in /tmp/nvflare/simulation/cifar10_tf_scaffold_alpha0.1/site-1/wandb/run-20260328_230258-d63e7b2f-site-1
+[38m2026-03-28 23:03:04,913 - INFO - Accuracy of the received model on round 1: 10.00%[0m
+[38m2026-03-28 23:03:04,913 - INFO - Train from epoch 4 to 8[0m
+[38m2026-03-28 23:04:03,534 - INFO - Finished Training[0m
+[38m2026-03-28 23:04:04,661 - INFO - Accuracy of the model: 44.87%[0m
+wandb:             accuracy ▁▅█
+wandb: local_model_accuracy ▁
+wandb:                 loss █▄▁
+wandb:         val_accuracy ▁▄█
+wandb:             val_loss ▇█▁
+wandb: Run summary:
+wandb:              accuracy 0.77108
+wandb: global_model_accuracy 0.0947
+wandb:  local_model_accuracy 0.4487
+wandb:                  loss 0.62484
+wandb:          val_accuracy 0.4507
+wandb:              val_loss 4.0423
+[38m2026-03-28 23:04:13,225 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy[0m
+[38m2026-03-28 23:04:13,242 - INFO - Loaded 24065 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy with label distribution:
+[38m2026-03-28 23:04:14,364 - INFO - current_round=1[0m
+wandb: Run data is saved locally in /tmp/nvflare/simulation/cifar10_tf_scaffold_alpha0.1/site-2/wandb/run-20260328_230414-d63e7b2f-site-2
+[38m2026-03-28 23:04:21,147 - INFO - Accuracy of the received model on round 1: 10.00%[0m
+[38m2026-03-28 23:04:21,148 - INFO - Train from epoch 4 to 8[0m
+[38m2026-03-28 23:05:14,916 - INFO - Finished Training[0m
+[38m2026-03-28 23:05:16,000 - INFO - Accuracy of the model: 51.17%[0m
+wandb:             accuracy ▁▅█
+wandb: local_model_accuracy ▁
+wandb:                 loss █▄▁
+wandb:         val_accuracy ▁▁█
+wandb:             val_loss ▁█▁
+wandb: Run summary:
+wandb:              accuracy 0.89919
+wandb: global_model_accuracy 0.0947
+wandb:  local_model_accuracy 0.5117
+wandb:                  loss 0.29754
+wandb:          val_accuracy 0.5161
+wandb:              val_loss 2.66062
+[38m2026-03-28 23:05:18,562 - INFO - Round 2 started.[0m
+[38m2026-03-28 23:05:24,830 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy[0m
+[38m2026-03-28 23:05:24,851 - INFO - Loaded 25935 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy with label distribution:
+[38m2026-03-28 23:05:25,966 - INFO - current_round=2[0m
+wandb: Run data is saved locally in /tmp/nvflare/simulation/cifar10_tf_scaffold_alpha0.1/site-1/wandb/run-20260328_230526-d63e7b2f-site-1
+[38m2026-03-28 23:05:32,978 - INFO - Accuracy of the received model on round 2: 52.19%[0m
+[38m2026-03-28 23:05:32,978 - INFO - Train from epoch 8 to 12[0m
+[38m2026-03-28 23:06:31,966 - INFO - Finished Training[0m
+[38m2026-03-28 23:06:33,061 - INFO - Accuracy of the model: 47.88%[0m
+wandb:             accuracy ▁▅█
+wandb: local_model_accuracy ▁
+wandb:                 loss █▄▁
+wandb:         val_accuracy ▄▁█
+wandb:             val_loss ▁▆█
+wandb: Run summary:
+wandb:              accuracy 0.81296
+wandb: global_model_accuracy 0.0947
+wandb:  local_model_accuracy 0.4788
+wandb:                  loss 0.52176
+wandb:          val_accuracy 0.4802
+wandb:              val_loss 4.55259
+[38m2026-03-28 23:06:41,845 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy[0m
+[38m2026-03-28 23:06:41,861 - INFO - Loaded 24065 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy with label distribution:
+[38m2026-03-28 23:06:42,921 - INFO - current_round=2[0m
+wandb: Run data is saved locally in /tmp/nvflare/simulation/cifar10_tf_scaffold_alpha0.1/site-2/wandb/run-20260328_230643-d63e7b2f-site-2
+[38m2026-03-28 23:06:49,683 - INFO - Accuracy of the received model on round 2: 52.19%[0m
+[38m2026-03-28 23:06:49,683 - INFO - Train from epoch 8 to 12[0m
+[38m2026-03-28 23:07:43,064 - INFO - Finished Training[0m
+[38m2026-03-28 23:07:44,168 - INFO - Accuracy of the model: 55.19%[0m
+wandb:             accuracy ▁▅█
+wandb: local_model_accuracy ▁
+wandb:                 loss █▄▁
+wandb:         val_accuracy ▁▆█
+wandb:             val_loss ▃█▁
+wandb: Run summary:
+wandb:              accuracy 0.92408
+wandb: global_model_accuracy 0.0947
+wandb:  local_model_accuracy 0.5519
+wandb:                  loss 0.22705
+wandb:          val_accuracy 0.5385
+wandb:              val_loss 2.60732
+[38m2026-03-28 23:07:46,841 - INFO - Round 3 started.[0m
+[38m2026-03-28 23:07:52,941 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy[0m
+[38m2026-03-28 23:07:52,959 - INFO - Loaded 25935 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy with label distribution:
+[38m2026-03-28 23:07:53,998 - INFO - current_round=3[0m
+wandb: Run data is saved locally in /tmp/nvflare/simulation/cifar10_tf_scaffold_alpha0.1/site-1/wandb/run-20260328_230754-d63e7b2f-site-1
+[38m2026-03-28 23:08:00,722 - INFO - Accuracy of the received model on round 3: 69.83%[0m
+[38m2026-03-28 23:08:00,722 - INFO - Train from epoch 12 to 16[0m
+[38m2026-03-28 23:08:59,487 - INFO - Finished Training[0m
+[38m2026-03-28 23:09:00,570 - INFO - Accuracy of the model: 49.44%[0m
+wandb:             accuracy ▁▄█
+wandb: local_model_accuracy ▁
+wandb:                 loss █▅▁
+wandb:         val_accuracy ▅█▁
+wandb:             val_loss █▁▇
+wandb: Run summary:
+wandb:              accuracy 0.83763
+wandb: global_model_accuracy 0.0947
+wandb:  local_model_accuracy 0.4944
+wandb:                  loss 0.45628
+wandb:          val_accuracy 0.487
+wandb:              val_loss 5.4222
+[38m2026-03-28 23:09:09,585 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy[0m
+[38m2026-03-28 23:09:09,601 - INFO - Loaded 24065 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy with label distribution:
+[38m2026-03-28 23:09:10,670 - INFO - current_round=3[0m
+wandb: Run data is saved locally in /tmp/nvflare/simulation/cifar10_tf_scaffold_alpha0.1/site-2/wandb/run-20260328_230911-d63e7b2f-site-2
+[38m2026-03-28 23:09:17,432 - INFO - Accuracy of the received model on round 3: 69.83%[0m
+[38m2026-03-28 23:09:17,433 - INFO - Train from epoch 12 to 16[0m
+[38m2026-03-28 23:10:11,127 - INFO - Finished Training[0m
+[38m2026-03-28 23:10:12,228 - INFO - Accuracy of the model: 54.97%[0m
+wandb:             accuracy ▁▄█
+wandb: local_model_accuracy ▁
+wandb:                 loss █▄▁
+wandb:         val_accuracy ▁█▃
+wandb:             val_loss ▁▄█
+wandb: Run summary:
+wandb:              accuracy 0.9358
+wandb: global_model_accuracy 0.0947
+wandb:  local_model_accuracy 0.5497
+wandb:                  loss 0.1977
+wandb:          val_accuracy 0.5359
+wandb:              val_loss 3.54535
+[38m2026-03-28 23:10:14,734 - INFO - Finished FedAvg.[0m
+[38m2026-03-28 23:10:20,530 - INFO - Loading train indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy[0m
+[38m2026-03-28 23:10:20,547 - INFO - Loaded 25935 training indices from /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy with label distribution:
+Running SCAFFOLD (4 rounds) with alpha = 0.1 and 2 clients
+Preparing CIFAR10 and doing data split with alpha = 0.1
+Partition CIFAR-10 dataset into 2 sites with Dirichlet sampling under alpha 0.1
+Save split index 1 of 2 to /tmp/cifar10_splits/clients2_alpha0.1/site-1.npy
+Save split index 2 of 2 to /tmp/cifar10_splits/clients2_alpha0.1/site-2.npy
+Split data saved to: /tmp/cifar10_splits/clients2_alpha0.1
+['/tmp/cifar10_splits/clients2_alpha0.1/site-1.npy', '/tmp/cifar10_splits/clients2_alpha0.1/site-2.npy']
+Note, get_status returns None in SimEnv. The simulation logs can be found at /tmp/nvflare/simulation/cifar10_tf_scaffold_alpha0.1
+Note, get_status returns None in SimEnv. The simulation logs can be found at /tmp/nvflare/simulation/cifar10_tf_scaffold_alpha0.1
+Result can be found in: /tmp/nvflare/simulation/cifar10_tf_scaffold_alpha0.1
+ All 4 algorithms finished!
+ Open the WandB project to compare:

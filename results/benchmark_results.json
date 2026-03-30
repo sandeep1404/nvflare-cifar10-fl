@@ -1,0 +1,82 @@
+{
+  "fedavg": {
+    "site-1": {
+      "step": 16,
+      "global_model_accuracy": 0.1,
+      "local_model_accuracy": 0.4813,
+      "val_accuracy": 0.4813,
+      "val_loss": 3.3688,
+      "training_accuracy": 0.827,
+      "training_loss": 0.4807
+    },
+    "site-2": {
+      "step": 16,
+      "global_model_accuracy": 0.1,
+      "local_model_accuracy": 0.5339,
+      "val_accuracy": 0.5339,
+      "val_loss": 2.5851,
+      "training_accuracy": 0.9307,
+      "training_loss": 0.2019
+    }
+  },
+  "fedprox": {
+    "site-1": {
+      "step": 16,
+      "global_model_accuracy": 0.0772,
+      "local_model_accuracy": 0.4635,
+      "val_accuracy": 0.4635,
+      "val_loss": 3.8155,
+      "training_accuracy": 0.8284,
+      "training_loss": 0.4745
+    },
+    "site-2": {
+      "step": 16,
+      "global_model_accuracy": 0.0772,
+      "local_model_accuracy": 0.5606,
+      "val_accuracy": 0.5606,
+      "val_loss": 2.5288,
+      "training_accuracy": 0.9297,
+      "training_loss": 0.2039
+    }
+  },
+  "fedopt": {
+    "site-1": {
+      "step": 16,
+      "global_model_accuracy": 0.1184,
+      "local_model_accuracy": 0.4801,
+      "val_accuracy": 0.4801,
+      "val_loss": 4.0065,
+      "training_accuracy": 0.8286,
+      "training_loss": 0.4761
+    },
+    "site-2": {
+      "step": 16,
+      "global_model_accuracy": 0.1184,
+      "local_model_accuracy": 0.5261,
+      "val_accuracy": 0.5261,
+      "val_loss": 2.8382,
+      "training_accuracy": 0.9321,
+      "training_loss": 0.2023
+    }
+  },
+  "scaffold": {
+    "site-1": {
+      "step": 16,
+      "global_model_accuracy": 0.0947,
+      "local_model_accuracy": 0.4944,
+      "val_accuracy": 0.487,
+      "val_loss": 5.4222,
+      "training_accuracy": 0.8376,
+      "training_loss": 0.4563
+    },
+    "site-2": {
+      "step": 16,
+      "global_model_accuracy": 0.0947,
+      "local_model_accuracy": 0.5497,
+      "val_accuracy": 0.5359,
+      "val_loss": 3.5453,
+      "training_accuracy": 0.9358,
+      "training_loss": 0.1977
+    }
+  }
+}
